@@ -4,7 +4,7 @@
 declare(strict_types=1);
 
 //espacio de trabajo para el archivo generador de json 
-namespace App\Helpers;
+namespace app\helpers;
 
 // Clase utilitaria encargada de estandarizar y emitir las respuestas JSON
 class RespuestaJson

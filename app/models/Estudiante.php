@@ -9,7 +9,7 @@ namespace app\models;
 // Importación de el archivo para la conexión con base de datos.
 require_once __DIR__ . '/../Config/ConexionBaseDatos.php';
 
-use App\Config\ConexionBaseDatos;
+use app\config\ConexionBaseDatos;
 use PDO;
 use PDOException;
 

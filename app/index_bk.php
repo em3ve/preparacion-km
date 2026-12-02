@@ -10,10 +10,10 @@ require_once __DIR__ . '/Helpers/ValidadorDatos.php';
 require_once __DIR__ . '/Helpers/RespuestaJson.php';
 
 // Utilización de las clases. 
-use App\Models\Usuario;
-use App\Controllers\ControladorUsuario;
-use App\Helpers\ValidadorDatos;
-use App\Helpers\RespuestaJson;
+use app\models\Usuario;
+use app\controllers\ControladorUsuario;
+use app\helpers\ValidadorDatos;
+use app\helpers\RespuestaJson;
 
 // Se instancian los objetos de controlador y de modelo. 
 $controladorUsuario = new ControladorUsuario();

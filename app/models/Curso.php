@@ -6,7 +6,7 @@ declare(strict_types=1);
 //espacio de trabajo para las clases del Modelo 
 namespace app\models;
 
-use App\Models\Leccion;
+use app\models\Leccion;
 
 //Definición de la clase cursos
 class Curso

@@ -8,8 +8,8 @@ require_once __DIR__ . '/../Models/Instructor.php';
 require_once __DIR__ . '/../Controllers/ControladorInstructor.php';
 
 // Utilización de las clases.
-use App\Models\Instructor;
-use App\Controllers\ControladorInstructor;
+use app\models\Instructor;
+use app\controllers\ControladorInstructor;
 
 // Se instancian los objetos de controlador y de modelo.
 $controladorInstructor = new ControladorInstructor();

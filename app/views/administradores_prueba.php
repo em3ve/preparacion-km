@@ -8,8 +8,8 @@ require_once __DIR__ . '/../Models/Administrador.php';
 require_once __DIR__ . '/../Controllers/ControladorAdministrador.php';
 
 // Utilización de las clases.
-use App\Models\Administrador;
-use App\Controllers\ControladorAdministrador;
+use app\models\Administrador;
+use app\controllers\ControladorAdministrador;
 
 // Se instancian los objetos de controlador y de modelo.
 $controladorAdmin = new ControladorAdministrador();

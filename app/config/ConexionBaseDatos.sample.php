@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 // Definición del espacio de trabajo. 
-namespace App\Config;
+namespace app\config;
 
 // Importación de clases. 
 use PDO;

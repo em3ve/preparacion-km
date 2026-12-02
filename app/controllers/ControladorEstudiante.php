@@ -4,7 +4,7 @@
 declare(strict_types=1);
 
 //espacio de trabajo para los controladores 
-namespace App\Controllers;
+namespace app\controllers;
 
 // Requerimiento de la clase del modelo y del validador de datos. 
 require_once __DIR__ . '/../Models/Estudiante.php';
@@ -13,10 +13,10 @@ require_once __DIR__ . '/../Helpers/ValidadorDatos.php';
 require_once __DIR__ . '/../Helpers/RespuestaJson.php';
 
 // Utilización de las clases. 
-use App\Models\Estudiante;
-use App\Models\Usuario;
-use App\Helpers\ValidadorDatos;
-use App\Helpers\RespuestaJson;
+use app\models\Estudiante;
+use app\models\Usuario;
+use app\helpers\ValidadorDatos;
+use app\helpers\RespuestaJson;
 
 // Controlador para las operaciones del rol Estudiante.
 class ControladorEstudiante

@@ -7,7 +7,7 @@ declare(strict_types=1);
 require_once __DIR__ . '/Models/Administrador.php';
 
 // Utilización de la clase del modelo.
-use App\Models\Administrador;
+use app\models\Administrador;
 
 // Se instancia el modelo para obtener el estado general de los usuarios desde vista_usuarios_segura.
 $modeloAdmin = new Administrador();

@@ -4,7 +4,7 @@
 declare(strict_types=1);
 
 //espacio de trabajo para el archivo de validación 
-namespace App\Helpers;
+namespace app\helpers;
 
 // Importación de la extensión utilizada para analizar los archivos que se suban a la plataforma. 
 use finfo;
